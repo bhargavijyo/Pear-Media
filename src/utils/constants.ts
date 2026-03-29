@@ -16,7 +16,7 @@ export const PROMPTS = {
 // API Configuration
 export const API_CONFIG = {
   OPENAI_MODEL: "gpt-4o-mini",
-  GEMINI_MODEL: "gemini-1.5-flash",
+  GEMINI_MODEL: "gemini-2.0-flash",
   TIMEOUT: 30000, // 30 seconds
 };
 
